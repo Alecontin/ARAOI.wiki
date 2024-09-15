@@ -19,6 +19,10 @@
 - One of my friends really enjoys breaking the game with Tainted Magdalene.
 - Honestly really solid in combination with Voodoo Head as you can get the benefit of the Red Chests without having to spend health.
 
+## Vampire Cloak
+- I wanted to add trails to the bats, but I can't seem to be able to change the `TRAIL_PARTICLE`'s color to black.
+- This item is supposed to be a counterpart to Holy Mantle. I mean, it should be pretty obvious.
+
 ## Voodoo Body
 - I could've dodged all that manual writing of tear effects if I just spawned a tear on top of the enemies each time a pin hit. However, it didn't sit right with me.
 - Aside from tear effects and the synergy mentioned in External Item Descriptions, this item has only ONE other synergy: It has a chance to apply the Brimstone Curse to enemies if Isaac has Brimstone.
