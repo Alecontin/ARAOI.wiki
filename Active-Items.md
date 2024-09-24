@@ -22,3 +22,6 @@ Here is a list of all the active items along with some additional information if
 ## Spellbook
 - For some reason rolling Delirious will crash your game. I was lucky enough to just naturally discover that. This has already been fixed.
 - You shouldn't be able to soft-lock yourself in the spell writing state, if you do, you should be able to just fully close the game and continue where you left off.
+
+## Wire Cutter
+- I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.
