@@ -9,6 +9,9 @@
 - Because of the above issue, I had to buff this item for The Lost, as it will not spawn health-based slots for him.
 - Fun fact: This was the FIRST item I ever made.
 
+## Lucky Coin
+- Only works for tears because I can't be bothered to learn how to redirect lasers.
+
 ## Rainbow Headband
 - This item has no length limit.
 - I had to make my own HSL to RGB function for this item to smoothly transition colors. It was a pain to figure out how to properly change its color without having weird artifacts.
