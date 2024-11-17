@@ -14,14 +14,12 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 ## Inverted High Priestess
 - Thought it would be really funny to just have Mom's Foot constantly stomp the player.
 ## Inverted Empress
-- First thing that came to mind when thinking for effects I could make for this card was the Mom Transformation, that's why it gives you Mom item effects on use.
-- Try to use this as We Need To Go Deeper, on top of special graphic tiles, as there's always a chance to roll Mom's Shovel. Or you could try to unlock The Forgotten with this, I won't stop you.
+- The previous functionality: getting 5 Mom items for a room, felt a bit useless with the RNG involved so I changed it to this.
 ## Inverted Emperor
 - I originally wanted to spawn a random boss that could appear on the current floor, but couldn't figure out how to get the `EntityVariant` IDs for the current floor, an I didn't want to just hardcode them, so it just uses the Delirious item.
 ## Inverted Hierophant
 - I continued the chain and made this card spawn Black Hearts.
 ## Inverted Lovers
-- 7% replacement chance.
 - When I made this card, it worked just like Reverse Lovers, only that it would remove a random familiar instead of giving you a Broken Heart. When I realized it was just too similar, I changed it to remove ALL your familiars and spawn an item for each familiar removed, and since that seemed a bit too broken I lowered the chance of it to replace Reverse Lovers.
 ## Inverted Chariot
 - Freezing all the enemies in place seemed like it would fit.
@@ -46,10 +44,12 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 ## Inverted Stars
 - Might've been inspired by Fiend Folio.
 ## Inverted Moon
-- I wanted to spawn a Dice Room on the floor, but was unable to. Just make sure to not stand in the middle of the room when using this card.
+- ~~I wanted to spawn a Dice Room on the floor, but was unable to. Just make sure to not stand in the middle of the room when using this card.~~
+- Was finally able to do what I wanted thanks to [Repentogon 1.0.12d](https://github.com/TeamREPENTOGON/REPENTOGON/releases/tag/1.0.12d)!
 ## Inverted Sun
 - HAAANK! DON'T LET THEM KNOW THAT CONFESSIONALS CAN REMOVE CURSES! HAAAAANK!
 ## Inverted Judgement
 - Spawns a Confessional. Honestly, I was surprised when I found out that Reverse Judgement didn't spawn one.
 ## Inverted World
-- I wanted to make it spawn a crawlspace that leads into a Black Market, couldn't figure it out, teleports you into a Black Market directly.
+- ~~I wanted to make it spawn a crawlspace that leads into a Black Market, couldn't figure it out, teleports you into a Black Market directly.~~
+- Guys I figured it out.
