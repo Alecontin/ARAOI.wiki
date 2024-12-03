@@ -7,7 +7,7 @@ Here is a list of all the active items along with some additional information if
 
   - Panic button will not make you immortal since it doesn't account for the `ModCallbacks.MC_PRE_PROJECTILE_COLLISION` callback being overwritten.
 
-## ![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/bag_of_holding.png?raw=true) Bag Of Holding
+## Bag Of Holding ![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/bag_of_holding.png?raw=true)
 - Absorbs active items that don't have a special charge.
 - Isaac can cycle between absorbed items with the drop button.
 - Using Bag of Holding while an item is selected will use that item instead.
