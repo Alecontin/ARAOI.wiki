@@ -5,51 +5,124 @@ All Reverse Cards have a 15% chance, unless specified, of turning into an Invert
 I wanted them to have an "Inverted" effect, but Reverse cards already do that, so I just continued the chain with most of them, or gave them better effects.
 
 
-
 ## Inverted Fool
-- Reversed Fool drops your pickups on the ground, and if you have enough of them you can spawn an item version of them, like "A Quarter" for 25 coins. This card expands upon that concept, dropping all your items into 10 pedestals.
-- A really cool use for this item is, let's say you got the following items in this order: Soy Milk, Rock Bottom, Polyphemus. Obviously, it would've been better to get Polyphemus first, then Rock Bottom and finally Soy Milk. With this card you are able to reorder your items for better stats. Or, you know, pick up the good items and reroll the mid ones. Just be careful when dropping more than 10, as some items will stack on other pedestals.
+- Drops all of Isaac's collectibles into 10 pedestals.
+- Excess items will be added to the pedestals item cycle.
+
+  - Reversed Fool drops your pickups on the ground, and if you have enough of them you can spawn an item version of them, like "A Quarter" for 25 coins. This card expands upon that concept, dropping all your items into 10 pedestals.
+  - A really cool use for this item is, let's say you got the following items in this order: Soy Milk, Rock Bottom, Polyphemus. Obviously, it would've been better to get Polyphemus first, then Rock Bottom and finally Soy Milk. With this card you are able to reorder your items for better stats. Or, you know, pick up the good items and reroll the mid ones. Just be careful when dropping more than 10, as some items will stack on other pedestals.
+
 ## Inverted Magician
-- I didn't have any good ideas for this card, so it just uses both Magicians and gives you flight as a bonus.
+- Activates the effects of both The Magician, The Magician? and gives you flight for the room.
+
+  - Yeah, I didn't have any good ideas for this card.
+
 ## Inverted High Priestess
-- Thought it would be really funny to just have Mom's Foot constantly stomp the player.
+- Activates the effects of The High Priestess? and 8 Mom's Toenail.
+
+  - Thought it would be really funny to just have Mom's Foot constantly stomp the player.
+
 ## Inverted Empress
-- The previous functionality: getting 5 Mom items for a room, felt a bit useless with the RNG involved so I changed it to this.
+- Spawns 10 MiniIsaacs
+
+  - The previous functionality: getting 5 Mom items for a room, felt a bit useless with the RNG involved so I changed it to this.
+
 ## Inverted Emperor
-- I originally wanted to spawn a random boss that could appear on the current floor, but couldn't figure out how to get the `EntityVariant` IDs for the current floor, an I didn't want to just hardcode them, so it just uses the Delirious item.
+- Uses the Delirious active item.
+
+  - I originally wanted to spawn a random boss that could appear on the current floor, but couldn't figure out how to get the `EntityVariant` IDs for the current floor, an I didn't want to just hardcode them, so it just uses the Delirious item.
+
 ## Inverted Hierophant
-- I continued the chain and made this card spawn Black Hearts.
+- Spawns 2 Black Hearts.
+
+  - I continued the chain of both Hierophants.
+
 ## Inverted Lovers
-- When I made this card, it worked just like Reverse Lovers, only that it would remove a random familiar instead of giving you a Broken Heart. When I realized it was just too similar, I changed it to remove ALL your familiars and spawn an item for each familiar removed, and since that seemed a bit too broken I lowered the chance of it to replace Reverse Lovers.
+- Removes all familiars and spawns an item from the current room's item pool for every 3 familiars removed.
+- If used when having less than 3 familiars, it will act like The Lovers?.
+
+  - After 2 reworks I think I finally balanced the card.
+
 ## Inverted Chariot
-- Freezing all the enemies in place seemed like it would fit.
+- Petrifies all enemies in the room.
+
+  - Normal enemies will remain petrified until killed, bosses will just be petrified for a decent amount of time.
+
 ## Inverted Justice
-- Let's be honest here, who doesn't just wait to use this in the Dark Doom/Chest? Making it spawn items was an obvious upgrade.
+- Spawns 2-4 items to choose from.
+
+  - Let's be honest here, who doesn't just wait to use this in the Dark Doom/Chest? Making it spawn items was an obvious upgrade.
+
 ## Inverted Hermit
-- Made this without checking Reverse Hermit, when I checked I thought it was just too similar and was about to rewrite it until I realized the possibility of getting a bad blind item and just turning it into money or getting your hearts back from a deal.
+- Converts the last collectible picked up into coins or heart containers depending on the price and the pool it was picked up from.
+- If used when not having any collectibles, it will act like The Hermit?.
+
+  - Made this without checking Reverse Hermit, when I checked I thought it was just too similar and was about to rewrite it until I realized the possibility of getting a bad blind item and just turning it into money or getting your hearts back from a deal.
+
 ## Inverted Wheel Of Fortune
-- There's a pill that gives you random pill effects, and a card that makes you pill up, but there's no card counterpart? So that's what I made.
+- Mimics a random card on use.
+- Has a 10% chance to destroy itself with each use.
+
+  - There's a pill that gives you random pill effects, and a card that makes you pill up, but there's no card counterpart? So that's what I made.
+
 ## Inverted Strength
-- Strength makes you stronger, Reverse Strength makes enemies weaker, so what was left was to make the enemies stronger.
+- Transforms all enemies in the room into a random champion variant.
+
+  - Strength makes you stronger, Reverse Strength makes enemies weaker, so what was left was to make the enemies stronger.
+
 ## Inverted Hanged Man
-- Made it spawn the hanged man himself.
+- Spawns the Greed mini-boss.
+- Spawns Super Greed if Greed was already spawned.
+- Spawns 2-10 secret room shopkeepers if Super Greed was already spawned.
+
+  - Made it spawn the hanged man himself. Pretty useful for preventing it's spawn in shops and secret rooms.
+
 ## Inverted Death
-- It spawns the Death Horseman as an ally. I now realize I should've made it just instantly kill Isaac.
+- Spawns a friendly Death Horseman.
+
+  - I now realize I should've made it just instantly kill Isaac.
+
 ## Inverted Temperance
-- First thing that came to mind was the Blood Oath item, so that's what I made, Blood Oath as a card.
+- Sets Isaac's health to Half a Heart.
+- Damage Up for every heart lost.
+
+  - First thing that came to mind was the Blood Oath item, so that's what I made, Blood Oath as a card.
+
 ## Inverted Devil
-- I just couldn't not have a card that teleports you to a special room.
+- Teleports Isaac to the Treasure Room, turning it into a Devil Treasure Room if it hasn't been visited yet.
+
+  - I just couldn't not have a card that teleports you to a special room.
+
 ## Inverted Tower
-- The Tower is random bombs, Reverse Tower is rocks for you to blow up, Inverse Tower is bombs for you to blow up stuff with. Simple math really.
+- Spawns 2-4 throwable bombs.
+
+  - The Tower is random bombs, Reverse Tower is rocks for you to blow up, Inverse Tower is bombs for you to blow up stuff with. Simple math really.
+
 ## Inverted Stars
-- Might've been inspired by Fiend Folio.
+- Spawns a glitched item with 5 random effects.
+
+  - Might've been inspired by Fiend Folio.
+
 ## Inverted Moon
-- ~~I wanted to spawn a Dice Room on the floor, but was unable to. Just make sure to not stand in the middle of the room when using this card.~~
-- Was finally able to do what I wanted thanks to [Repentogon 1.0.12d](https://github.com/TeamREPENTOGON/REPENTOGON/releases/tag/1.0.12d)!
+- Spawns a Dice Room and teleports Isaac to it.
+- If a Dice Room can't be generated, teleports Isaac to a random room.
+
+  - ~~I wanted to spawn a Dice Room on the floor, but was unable to. Just make sure to not stand in the middle of the room when using this card.~~
+  - Was finally able to do what I originally wanted thanks to [Repentogon 1.0.12d](https://github.com/TeamREPENTOGON/REPENTOGON/releases/tag/1.0.12d)!
+
 ## Inverted Sun
-- HAAANK! DON'T LET THEM KNOW THAT CONFESSIONALS CAN REMOVE CURSES! HAAAAANK!
+- Gives Isaac all curses, Damocles and Sacred Orb for the floor.
+- !!! Only works at the start of a new floor, otherwise it will act like The Sun?.
+
+  - HAAANK! DON'T LET THEM KNOW THAT CONFESSIONALS CAN REMOVE CURSES! HAAAAANK!
+
 ## Inverted Judgement
-- Spawns a Confessional. Honestly, I was surprised when I found out that Reverse Judgement didn't spawn one.
+- Spawns a Confessional.
+
+  - Honestly, I was surprised when I found out that Reverse Judgement didn't spawn one.
+
 ## Inverted World
-- ~~I wanted to make it spawn a crawlspace that leads into a Black Market, couldn't figure it out, teleports you into a Black Market directly.~~
-- Guys I figured it out.
+- Spawns a crawlspace leading to a Black Market.
+- If the floor's crawlspace has already been visited, it will lead there instead.
+
+  - It will lead to the original crawlspace if it has already been visited not because I wanted it to, but because for some reason it just won't change no matter what I try.
