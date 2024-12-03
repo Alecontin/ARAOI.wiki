@@ -1,3 +1,6 @@
+## Inverted Spades
+- The chance is additive! Meaning that if the normal chance for a card to be replaced is 15% and the trinket adds 10%, the final chance would be 25%
+
 ## Spare Battery
 - This honestly could've just been a pocket item.
 
