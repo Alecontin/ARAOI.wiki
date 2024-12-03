@@ -1,13 +1,13 @@
 Here is a list of all the active items along with some additional information if the item needs it.
 
-## ![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/3d_glasses.png?raw=true) 3D Glasses
+## 3D Glasses
 - Toggle's Isaac's color between red and blue.
 - While held, enemy projectiles will spawn with a red and blue tint.
 - Isaac will not take damage from tears of the same color as him.
 
   - Panic button will not make you immortal since it doesn't account for the `ModCallbacks.MC_PRE_PROJECTILE_COLLISION` callback being overwritten.
 
-## Bag Of Holding ![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/bag_of_holding.png?raw=true)
+## Bag Of Holding
 - Absorbs active items that don't have a special charge.
 - Isaac can cycle between absorbed items with the drop button.
 - Using Bag of Holding while an item is selected will use that item instead.
