@@ -24,7 +24,7 @@ Here you will find a list of all the items this mod adds, as well as all the inf
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/voodoo_body.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Passive-Items#voodoo-body)
 
 ### Pocket Items
-[![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/pickups/inverted_card.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Pocket-Items#inverted-spades)
+[![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/pickups/inverted_card.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Pocket-Items#inverted-cards)
 
 ### Trinkets
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/inverted_spades.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Trinkets#inverted-spades)
