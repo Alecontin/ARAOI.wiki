@@ -1,27 +1,64 @@
 Here is a list of all the active items along with some additional information if the item needs it.
 
 ## 3D Glasses
-- Panic Button will almost ALWAYS result in you getting hit, since it does not account for the `ModCallbacks.MC_PRE_PROJECTILE_COLLISION` overwrite.
+- Toggle's Isaac's color between red and blue.
+- While held, enemy projectiles will spawn with a red and blue tint.
+- Isaac will not take damage from tears of the same color as him.
+
+  - Panic button will not make you immortal since it doesn't account for the `ModCallbacks.MC_PRE_PROJECTILE_COLLISION` callback being overwritten.
 
 ## Bag Of Holding
-- Weirdly enough, single use items do not trigger `ModCallbacks.MC_POST_TRIGGER_COLLECTIBLE_REMOVED`, so those have been accounted for manually.
-- You should not try to bag special items such as Urn Of Souls and Eden's Soul since those have a special interaction.
-- Glowing Hourglass is counted as a single use item because otherwise you would be able to use it infinitely.
-- Mama Mega, although it is a single use item, I accounted for the fact that you can use it for free if you have Golden Bombs.
+- Absorbs active items that don't have a special charge.
+- Isaac can cycle between absorbed items with the drop button.
+- Using Bag of Holding while an item is selected will use that item instead.
+- Charge time varies depending on the last item used and updates with every use.
+- Wisp: Spawns a wisp corresponding to the selected item.
+
+  - Weirdly enough, single use items do not trigger `ModCallbacks.MC_POST_TRIGGER_COLLECTIBLE_REMOVED`, so those have been accounted for manually.
+  - Glowing Hourglass is counted as a single use item because otherwise you would be able to use it infinitely.
+  - Bag of Holding accounts for the Mama Mega and Golden Bombs interaction.
 
 ## Eternal Dplopia
-- The curse does not delete story items, and can not delete the item that you just picked up.
+- Duplicates items into random ones from the current pool.
+- Items will become cursed, having a 25% chance one of your items.
+- Each cursed item picked up will increase that chance by 5%.
+- The chance will reset each floor.
+- Luck deacreases the deletion chance by 1% per 1 luck.
+- Wisp: 35% chance of a wisp being deleted instead of an item, you can only have a max of 2 wisps.
+
+  - The curse does not delete story items, and can not delete the item that you just picked up.
+  - Deletion chance is capped at 20%, and is calculated after adding the picked up items, which means at 10 luck you can pick up 2 items and the chance would remain at 20%.
+  - The deletion chance of a cursed item is displayed in it's External Item Description and is calculated for the closest player to it.
 
 ## Glass Die
-- Although untested, it should work with modded item pools, in which case the displayed icon will resemble the Steam icon.
+- First use: Stores the current item pool inside the die.
+- Second use: Rerolls items in the room into the stored item pool and removes it, allowing for another item pool to be stored.
+
+  - Although untested, it should work with modded item pools, in which case the displayed icon will resemble the Steam icon.
 
 ## Rubik's Cube
-- The trinket this item drops should not be able to spawn naturally unless somehow another mod uses and unlocks an achievement ID of `759807`.
-- If you have Golden Trinkets unlocked, succeeding in your first try will drop a golden version of the Solved Rubik's Cube.
+- 10% chance of dropping a [Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) and destroying itself.
+- Wisp: Each wisp will enhance the [Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) stats by 10%.
+
+  - The trinket this item drops should not be able to spawn naturally unless somehow another mod uses and unlocks an achievement ID of `759807`.
+  - If you have Golden Trinkets unlocked, succeeding in your first try will drop a golden version of the Solved Rubik's Cube.
 
 ## Spellbook
-- For some reason rolling Delirious will crash your game. I was lucky enough to just naturally discover that. This has already been fixed.
-- You shouldn't be able to soft-lock yourself in the spell writing state, if you do, you should be able to just fully close the game and continue where you left off.
+- On use, spawns an open Spellbook above Isaac.
+- Shooting in any direction will write to the Spellbook.
+- Casting the spell will mimic the use of a random item.
+- Writing the same spell will use the same item.
+- If the used item was a passive item, it will instead give it to Isaac for the rest of the floor.
+- Wisp: Spawns a wisp corresponding to the selected item. (Active Items Only)
+
+  - The seed is based on the current run's seed, so playing on the same seed will give you the same items.
+  - The Spellbook is unable to roll into the Delirious active item because for some reason it crashes the game.
+  - You shouldn't be able to soft-lock yourself in the spell writing state, if you do, you should be able to just fully close the game and continue where you left off.
 
 ## Wire Cutter
-- I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.
+- Allows Isaac to collect all pickups instead of choosing between them.
+- Each pickup consumes 1 charge.
+- !!! Can't be recharged !!!
+- The Lost: When used within a Devil Deal, Black Market, or the first room in the Dark Room, consumes all charges and makes all items free, allowing Isaac to pick up all the items.
+
+  - I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.
