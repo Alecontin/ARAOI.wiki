@@ -20,7 +20,7 @@ Here is a list of all the active items along with some additional information if
 
 ## Eternal Dplopia
 - Duplicates items into random ones from the current pool.
-- Items will become cursed, having a 25% chance one of your items.
+- Items will become cursed, having a 25% chance of deleting one of your items.
 - Each cursed item picked up will increase that chance by 5%.
 - The chance will reset each floor.
 - Luck deacreases the deletion chance by 1% per 1 luck.
