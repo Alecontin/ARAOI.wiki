@@ -8,6 +8,7 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 ## Inverted Fool
 - Drops all of Isaac's collectibles into 10 pedestals.
 - Excess items will be added to the pedestals item cycle.
+- Tarot Cloth: 10 -> 15.
 
   - Reversed Fool drops your pickups on the ground, and if you have enough of them you can spawn an item version of them, like "A Quarter" for 25 coins. This card expands upon that concept, dropping all your items into 10 pedestals.
   - A really cool use for this item is, let's say you got the following items in this order: Soy Milk, Rock Bottom, Polyphemus. Obviously, it would've been better to get Polyphemus first, then Rock Bottom and finally Soy Milk. With this card you are able to reorder your items for better stats. Or, you know, pick up the good items and reroll the mid ones. Just be careful when dropping more than 10, as some items will stack on other pedestals.
@@ -19,6 +20,7 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted High Priestess
 - Activates the effects of The High Priestess? and 8 Mom's Toenail.
+- Tarot Cloth: Twice.
 
   - Thought it would be really funny to just have Mom's Foot constantly stomp the player.
 
@@ -29,11 +31,13 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted Emperor
 - Uses the Delirious active item.
+- Tarot Cloth: Twice.
 
   - I originally wanted to spawn a random boss that could appear on the current floor, but couldn't figure out how to get the `EntityVariant` IDs for the current floor, an I didn't want to just hardcode them, so it just uses the Delirious item.
 
 ## Inverted Hierophant
 - Spawns 2 Black Hearts.
+- Tarot Cloth: 2 -> 3.
 
   - I continued the chain of both Hierophants.
 
@@ -50,6 +54,7 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted Justice
 - Spawns 2-4 items to choose from.
+- Tarot Cloth: 2-4 -> 3-5.
 
   - Let's be honest here, who doesn't just wait to use this in the Dark Doom/Chest? Making it spawn items was an obvious upgrade.
 
@@ -62,6 +67,7 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 ## Inverted Wheel Of Fortune
 - Mimics a random card on use.
 - Has a 10% chance to destroy itself with each use.
+- Tarot Cloth: 10 -> 7.
 
   - There's a pill that gives you random pill effects, and a card that makes you pill up, but there's no card counterpart? So that's what I made.
 
@@ -79,14 +85,17 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted Death
 - Spawns a friendly Death Horseman.
+- Tarot Cloth: Twice.
 
   - I now realize I should've made it just instantly kill Isaac.
 
 ## Inverted Temperance
-- Sets Isaac's health to Half a Heart.
-- Damage Up for every heart lost.
+- Drains all of Isaac's Red Hearts.
+- +0.75 Damage for every Half a Heart lost.
+- Tarot Cloth: Effect is calculated as if Isaac had double his current health.
 
   - First thing that came to mind was the Blood Oath item, so that's what I made, Blood Oath as a card.
+  - Turns out that the Blood Oath damage calculation from the wiki is not accurate at all, got frustrated so I changed it.
 
 ## Inverted Devil
 - Teleports Isaac to the Treasure Room, turning it into a Devil Treasure Room if it hasn't been visited yet.
@@ -95,11 +104,13 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted Tower
 - Spawns 2-4 throwable bombs.
+- Tarot Cloth: 2-4 -> 3-5.
 
   - The Tower is random bombs, Reverse Tower is rocks for you to blow up, Inverse Tower is bombs for you to blow up stuff with. Simple math really.
 
 ## Inverted Stars
 - Spawns a glitched item with 5 random effects.
+- Tarot Cloth: a glitched item -> two glitched items.
 
   - Might've been inspired by Fiend Folio.
 
