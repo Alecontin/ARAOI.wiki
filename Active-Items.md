@@ -4,6 +4,7 @@ Here is a list of all the active items along with some additional information if
 - Toggle's Isaac's color between red and blue.
 - While held, enemy projectiles will spawn with a red and blue tint.
 - Isaac will not take damage from tears of the same color as him.
+- Locust: Small red and blue locusts that deal 0.5x Isaac's damage.
 
   - Panic button will not make you immortal since it doesn't account for the `ModCallbacks.MC_PRE_PROJECTILE_COLLISION` callback being overwritten.
 
@@ -25,6 +26,7 @@ Here is a list of all the active items along with some additional information if
 - The chance will reset each floor.
 - Luck deacreases the deletion chance by 1% per 1 luck.
 - Wisp: 35% chance of a wisp being deleted instead of an item, you can only have a max of 2 wisps.
+- Locust: 2 white locusts that deal normal damage.
 
   - The curse does not delete story items, and can not delete the item that you just picked up.
   - Deletion chance is capped at 20%, and is calculated after adding the picked up items, which means at 10 luck you can pick up 2 items and the chance would remain at 20%.
@@ -39,6 +41,7 @@ Here is a list of all the active items along with some additional information if
 ## Rubik's Cube
 - 10% chance of dropping a [Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) and destroying itself.
 - Wisp: Each wisp will enhance the [Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) stats by 10%.
+- Locust: Color-changing locust that deals 1.2x Isaac's damage.
 
   - The trinket this item drops should not be able to spawn naturally unless somehow another mod uses and unlocks an achievement ID of `759807`.
   - If you have Golden Trinkets unlocked, succeeding in your first try will drop a golden version of the Solved Rubik's Cube.
@@ -54,11 +57,13 @@ Here is a list of all the active items along with some additional information if
   - The seed is based on the current run's seed, so playing on the same seed will give you the same items.
   - The Spellbook is unable to roll into the Delirious active item because for some reason it crashes the game.
   - You shouldn't be able to soft-lock yourself in the spell writing state, if you do, you should be able to just fully close the game and continue where you left off.
+  - Going over the writing cap will clear the written spell, allowing you to restart if you've made a mistake.
 
 ## Wire Cutter
 - Allows Isaac to collect all pickups instead of choosing between them.
 - Each pickup consumes 1 charge.
 - !!! Can't be recharged !!!
 - The Lost: When used within a Devil Deal, Black Market, or the first room in the Dark Room, consumes all charges and makes all items free, allowing Isaac to pick up all the items.
+- Locust: 2 small red locusts that deal 0.5x Isaac's damage.
 
   - I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.
