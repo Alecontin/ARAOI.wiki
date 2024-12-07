@@ -31,6 +31,7 @@
 ## Lucky Coin
 - Double-tapping a fire button throws a coin in that direction.
 - Shooting at a coin redirects the tear towards the closest enemy and has a 50/50 chance of either doubling or halving the tear's damage.
+- Every 1 Luck adds 1% chance towards doubling the damage.
 - !!! Only works for tears !!!
 - Yellow locust with a 1.5% chance per hit of spawning a coin.
 
