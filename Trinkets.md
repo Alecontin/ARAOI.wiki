@@ -19,7 +19,6 @@ Due to this, I will refer to those states as tiers:
 - Tier 3: Spawns 2 extra batteries.
 
   - Accounts for Sharp Plug!
-  - This honestly could've just been a pocket item.
 
 ## Solved Rubik's Cube
 - All stats up.
