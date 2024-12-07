@@ -1,7 +1,7 @@
 Here is a list of all the active items along with some additional information if the item needs it.
 
 ## 3D Glasses
-- Toggle's Isaac's color between red and blue.
+- Toggles Isaac's color between red and blue.
 - While held, enemy projectiles will spawn with a red and blue tint.
 - Isaac will not take damage from tears of the same color as him.
 - Locust: Small red and blue locusts that deal 0.5x Isaac's damage.
