@@ -3,6 +3,7 @@
 - +1 Luck.
 - Spawns a random pickup at the start of the next run.
 - Pickups can be any variant of: Coin, Key, Bomb, Heart, Battery, Chest
+- Locust: Small white locust that deals 0.5x Isaac's damage.
 
   - When picking up Eden's Blessing, the Tears stat given by Blessing's Petal will be removed.
   - This item can spawn every type of chest, and I really mean EVERY type of chest, including Mom's Chest, however, that is extremely rare.
@@ -10,6 +11,7 @@
 ## Duality Halo
 - If a Deal doesn't spawn, it will try to spawn a deal item in the boss room using the deal spawn chance.
 - Taking an item spawned this way will not affect deal chance.
+- Locust: Small black and white locusts that deal 0.5x Isaac's damage.
 
   - I originally wanted to make it so if you took a Devil Deal it would lock you into them, but I couldn't figure out how to detect when the player picks up a specific item pedestal.
 
@@ -20,6 +22,7 @@
 - Duplicates rewards from slots. (All of the listed above)
 - 10% Chance for enemies to spawn a coin on death.
 - The Lost: Will not spawn slots that require health.
+- Locust: Yellow locust with a 5% chance per hit of spawning a coin.
 
   - Slots always spawn on the top-left of the room. However, they will spawn in the center of the room in skinny "i" shaped rooms. In some rooms, this forces you to either play the slot to pass or blow up the machine.
   - Because of the above issue, I had to buff this item for The Lost, as it will not spawn health-based slots for him.
@@ -29,6 +32,7 @@
 - Double-tapping a fire button throws a coin in that direction.
 - Shooting at a coin redirects the tear towards the closest enemy and has a 50/50 chance of either doubling or halving the tear's damage.
 - !!! Only works for tears !!!
+- Yellow locust with a 1.5% chance per hit of spawning a coin.
 
   - Pretty sure I could've made it work for lasers as well but can't because of the way I made the floating coin.
 
@@ -36,6 +40,7 @@
 - Isaac leaves a trail of rainbow creep.
 - The creep deals 66% of Isaac's damage per tick and inherits his tear effects.
 - The trail timeout increases by 3 update frames every 25 seconds.
+- Locust: Rainbow locust that leaves behind rainbow creep.
 
   - This item has no length limit.
   - I had to make my own HSL to RGB function for this item to smoothly transition colors. It was a pain to figure out how to properly change its color without having weird artifacts.
@@ -65,6 +70,7 @@
 - Damaging an enemy will spawn a pin on a random enemy that deals 35% of the original damage and ignores armor.
 - Pins copy the majority of Isaac's tear effects.
 - If Isaac has Voodo Head, the pins will deal 50% of the original damage instead.
+- Locust: Gray locust that spawns pins on random enemies on hit.
 
   - I could've dodged all that manual writing of tear effects if I just spawned a tear on top of the enemies each time a pin hit. However, it didn't sit 
 right with me.
