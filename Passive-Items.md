@@ -28,7 +28,7 @@
   - Because of the above issue, I had to buff this item for The Lost, as it will not spawn health-based slots for him.
   - Fun fact: This was the FIRST item I ever made.
 
-## Lucky Coin![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
+## Lucky Coin![Q3](https://github.com/user-attachments/assets/1317ebf5-d47b-41e7-b3be-a7137f6a9ca2)
 - Double-tapping a fire button throws a coin in that direction.
 - Shooting at a coin redirects the tear towards the closest enemy and has a 50/50 chance of either doubling or halving the tear's damage.
 - Every 1 Luck adds 1% chance towards doubling the damage.
