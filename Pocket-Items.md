@@ -44,6 +44,7 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 ## Inverted Lovers
 - Removes all familiars and spawns an item from the current room's item pool for every 3 familiars removed.
 - If used when having less than 3 familiars, it will act like The Lovers?.
+- Tarot Cloth: Every 3 -> 2 familiars removed.
 
   - After 2 reworks I think I finally balanced the card.
 
@@ -54,9 +55,10 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted Justice
 - Spawns 2-4 items to choose from.
-- Tarot Cloth: 2-4 -> 3-5.
+- Tarot Cloth: 2-4 -> 4-14.
 
   - Let's be honest here, who doesn't just wait to use this in the Dark Doom/Chest? Making it spawn items was an obvious upgrade.
+  - When you use this card in The Chest/Dark Room you can pick up all the items.
 
 ## Inverted Hermit
 - Converts the last collectible picked up into coins or heart containers depending on the price and the pool it was picked up from.
@@ -104,7 +106,7 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted Tower
 - Spawns 2-4 throwable bombs.
-- Tarot Cloth: 2-4 -> 3-5.
+- Tarot Cloth: 2-4 -> 5-7.
 
   - The Tower is random bombs, Reverse Tower is rocks for you to blow up, Inverse Tower is bombs for you to blow up stuff with. Simple math really.
 
