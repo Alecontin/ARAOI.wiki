@@ -38,6 +38,13 @@ Here is a list of all the active items along with some additional information if
 
   - Although untested, it should work with modded item pools, in which case the displayed icon will resemble the Steam icon.
 
+## Recycle![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
+- Turns a selected collectible into random variants of 1 Bomb, 1 Key and 1 Coin pickups
+- 1 in 5 chance of spawning a collectible instead
+- Recycling this item will yield no rewards!
+
+  - I'm tired of waiting for Taurus!!!
+
 ## Rubik's Cube![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - 10% chance of dropping a [Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) and destroying itself.
 - Wisp: Each wisp will enhance the [Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) stats by 10%.
@@ -66,4 +73,5 @@ Here is a list of all the active items along with some additional information if
 - The Lost: When used within a Devil Deal, Black Market, or the first room in the Dark Room, consumes all charges and makes all items free, allowing Isaac to pick up all the items.
 - Locust: 2 small red locusts that deal 0.5x Isaac's damage.
 
-  - I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.
+  - ~~I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.~~
+  - Turns out it was a Null Effect
