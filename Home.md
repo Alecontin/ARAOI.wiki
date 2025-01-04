@@ -9,6 +9,7 @@ Here you will find a list of all the items this mod adds, as well as all the inf
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/bag_of_holding.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Active-Items#bag-of-holding)
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/eternal_dplopia.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Active-Items#eternal-dplopia)
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/glass_die.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Active-Items#glass-die)
+[![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/recycle.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Active-Items#recycle)
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rubiks_cube.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Active-Items#rubiks-cube)
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/spellbook.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Active-Items#spellbook)
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/wire_cutter.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Active-Items#wire-cutter)
@@ -27,6 +28,7 @@ Here you will find a list of all the items this mod adds, as well as all the inf
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/pickups/inverted_card.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Pocket-Items#inverted-cards)
 
 ### Trinkets
+[![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/bountiful_sack.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Trinkets#bountiful-sack)
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/inverted_spades.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Trinkets#inverted-spades)
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/spare_battery.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Trinkets#spare-battery)
 [![](https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true)](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube)
