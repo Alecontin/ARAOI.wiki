@@ -39,9 +39,11 @@ Here is a list of all the active items along with some additional information if
   - Although untested, it should work with modded item pools, in which case the displayed icon will resemble the Steam icon.
 
 ## Recycle![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
-- Turns a selected collectible into random variants of 1 Bomb, 1 Key and 1 Coin pickups
-- 1 in 5 chance of spawning a collectible instead
+- Turns a selected collectible into random variants of 1 Bomb, 1 Key and 1 Coin pickups.
+- 1 in 5 chance of spawning a collectible instead.
 - Recycling this item will yield no rewards!
+- Wisp: Spawns a Lemegeton wisp of the removed collectible.
+- Locust: Green locust that poisons enemies.
 
   - I'm tired of waiting for Taurus!!!
 
