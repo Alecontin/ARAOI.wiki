@@ -4,6 +4,12 @@ Due to this, I will refer to those states as tiers:
 - Tier 2: When the trinket is Golden or the player is holding Mom's Box
 - Tier 3: When the trinket is Golden AND the player is holding Mom's Box
 
+## Bountiful Sack
+- Rooms with no enemies in them also spawn room clear rewards.
+- Tier 2 and 3: Nothing extra
+
+  - I don't like when my reward for exploring is an empty room with nothing in it.
+
 ## Inverted Spades
 - Increases chance for Reverse Cards to be replaced with Inverted Cards by 10%.
 - Tier 2: 20% chance.
