@@ -25,6 +25,7 @@ Here is a list of all the active items along with some additional information if
 - Each cursed item picked up will increase that chance by 5%.
 - The chance will reset each floor.
 - Luck deacreases the deletion chance by 1% per 1 luck.
+- Car Battery: Triplicates items into random ones from the current pool.
 - Wisp: 35% chance of a wisp being deleted instead of an item, you can only have a max of 2 wisps.
 - Locust: 2 white locusts that deal normal damage.
 
@@ -35,6 +36,7 @@ Here is a list of all the active items along with some additional information if
 ## Glass Die![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
 - First use: Stores the current item pool inside the die.
 - Second use: Rerolls items in the room into the stored item pool and removes it, allowing for another item pool to be stored.
+- Car Battery: Adds an extra item to the pedestals item cycle.
 
   - Although untested, it should work with modded item pools, in which case the displayed icon will resemble the Steam icon.
 
@@ -42,6 +44,7 @@ Here is a list of all the active items along with some additional information if
 - Turns a selected collectible into random variants of 1 Bomb, 1 Key and 1 Coin pickups.
 - 1 in 5 chance of spawning a collectible instead.
 - Recycling this item will yield no rewards!
+- Car Battery: Spawns 1 random extra pickup.
 - Wisp: Spawns a Lemegeton wisp of the removed collectible.
 - Locust: Green locust that poisons enemies.
 
@@ -61,6 +64,7 @@ Here is a list of all the active items along with some additional information if
 - Casting the spell will mimic the use of a random item.
 - Writing the same spell will use the same item.
 - If the used item was a passive item, it will instead give it to Isaac for the rest of the floor.
+- Car Battery: Will cast the spells twice.
 - Wisp: Spawns a wisp corresponding to the selected item. (Active Items Only)
 
   - The seed is based on the current run's seed, so playing on the same seed will give you the same items.
