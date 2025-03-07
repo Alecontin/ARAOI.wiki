@@ -1,6 +1,6 @@
 Here is a list of all the active items along with some additional information if the item needs it.
 
-## <img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/3d_glasses.png?raw=true" width=64 align="middle"/>3D Glasses![Q1](https://github.com/user-attachments/assets/c9dafaee-3a65-4ccb-ae8c-2d6e88e99e72)
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/3d_glasses.png?raw=true" width=64 align="top"/></sup>3D Glasses![Q1](https://github.com/user-attachments/assets/c9dafaee-3a65-4ccb-ae8c-2d6e88e99e72)
 - Toggles Isaac's color between [[red]] and [blue]().
 - While held, enemy projectiles will spawn with a [[red]] and [blue]() tint.
 - Isaac will not take damage from tears of the same color as him.
@@ -8,7 +8,7 @@ Here is a list of all the active items along with some additional information if
 
   - Panic button will not make you immortal since it doesn't account for the `ModCallbacks.MC_PRE_PROJECTILE_COLLISION` callback being overwritten.
 
-## Bag Of Holding![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/bag_of_holding.png?raw=true" width=64 align="top"/></sup>Bag Of Holding![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
 - Absorbs active items that don't have a special charge.
 - Isaac can cycle between absorbed items with the drop button.
 - Using Bag of Holding while an item is selected will use that item instead.
@@ -19,7 +19,7 @@ Here is a list of all the active items along with some additional information if
   - Glowing Hourglass is counted as a single use item because otherwise you would be able to use it infinitely.
   - Bag of Holding accounts for the Mama Mega and Golden Bombs interaction.
 
-## Eternal Dplopia![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/eternal_dplopia.png?raw=true" width=64 align="top"/></sup>Eternal Dplopia![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
 - Duplicates items into random ones from the current pool.
 - Items will become cursed, having a 25% chance of deleting one of your items.
 - Each cursed item picked up will increase that chance by 5%.
@@ -33,14 +33,14 @@ Here is a list of all the active items along with some additional information if
   - Deletion chance is capped at 20%, and is calculated after adding the picked up items, which means at 10 luck you can pick up 2 items and the chance would remain at 20%.
   - The deletion chance of a cursed item is displayed in it's External Item Description and is calculated for the closest player to it.
 
-## Glass Die![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/glass_die.png?raw=true" width=64 align="top"/></sup>Glass Die![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
 - First use: Stores the current item pool inside the die.
 - Second use: Rerolls items in the room into the stored item pool and removes it, allowing for another item pool to be stored.
 - Car Battery: Adds an extra item to the pedestals item cycle.
 
   - Although untested, it should work with modded item pools, in which case the displayed icon will resemble the Steam icon.
 
-## Recycle![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/recycle.png?raw=true" width=64 align="top"/></sup>Recycle![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - Turns a selected collectible into random variants of 1 Bomb, 1 Key and 1 Coin pickups.
 - 1 in 5 chance of spawning a collectible instead.
 - Recycling this item will yield no rewards!
@@ -50,15 +50,17 @@ Here is a list of all the active items along with some additional information if
 
   - I'm tired of waiting for Taurus!!!
 
-## Rubik's Cube![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
-- 10% chance of dropping a [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true" h="16" align="top"/>Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) and destroying itself.
-- Wisp: Each wisp will enhance the [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true" h="16" align="top"/>Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) stats by 10%.
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rubiks_cube.png?raw=true" width=64 align="top"/></sup>Rubik's Cube![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
+- 10% chance of dropping a [<sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true" h="16" align="top"/></sup>Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) and destroying itself.
+- Wisp: Each wisp will enhance the [<sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true" h="16" align="top"/></sup>Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) stats by 10%.
 - Locust: Color-changing locust that deals 1.2x Isaac's damage.
 
   - The trinket this item drops should not be able to spawn naturally unless somehow another mod uses and unlocks an achievement ID of `759807`.
   - If you have Golden Trinkets unlocked, succeeding in your first try will drop a golden version of the Solved Rubik's Cube.
 
-## Spellbook![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
+
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/spellbook.png?raw=true" width=64 align="top"/></sup>Spellbook![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
+
 - On use, spawns an open Spellbook above Isaac.
 - Shooting in any direction will write to the Spellbook.
 - Casting the spell will mimic the use of a random item.
@@ -72,7 +74,7 @@ Here is a list of all the active items along with some additional information if
   - You shouldn't be able to soft-lock yourself in the spell writing state, if you do, you should be able to just fully close the game and continue where you left off.
   - Going over the writing cap will clear the written spell, allowing you to restart if you've made a mistake.
 
-## Wire Cutter![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/wire_cutter.png?raw=true" width=64 align="top"/></sup>Wire Cutter![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - Allows Isaac to collect all pickups instead of choosing between them.
 - Each pickup consumes 1 charge.
 - !!! Can't be recharged !!!
