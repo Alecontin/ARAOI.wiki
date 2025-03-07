@@ -1,10 +1,10 @@
 Here is a list of all the active items along with some additional information if the item needs it.
 
-## 3D Glasses![Q1](https://github.com/user-attachments/assets/c9dafaee-3a65-4ccb-ae8c-2d6e88e99e72)
-- Toggles Isaac's color between red and blue.
-- While held, enemy projectiles will spawn with a red and blue tint.
+## <img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/3d_glasses.png?raw=true" width=64 align="middle"/>3D Glasses![Q1](https://github.com/user-attachments/assets/c9dafaee-3a65-4ccb-ae8c-2d6e88e99e72)
+- Toggles Isaac's color between [[red]] and [blue]().
+- While held, enemy projectiles will spawn with a [[red]] and [blue]() tint.
 - Isaac will not take damage from tears of the same color as him.
-- Locust: Small red and blue locusts that deal 0.5x Isaac's damage.
+- Locust: Small [[red]] and [blue]() locusts that deal 0.5x Isaac's damage.
 
   - Panic button will not make you immortal since it doesn't account for the `ModCallbacks.MC_PRE_PROJECTILE_COLLISION` callback being overwritten.
 
@@ -51,8 +51,8 @@ Here is a list of all the active items along with some additional information if
   - I'm tired of waiting for Taurus!!!
 
 ## Rubik's Cube![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
-- 10% chance of dropping a [Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) and destroying itself.
-- Wisp: Each wisp will enhance the [Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) stats by 10%.
+- 10% chance of dropping a [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true" h="16" align="top"/>Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) and destroying itself.
+- Wisp: Each wisp will enhance the [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true" h="16" align="top"/>Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) stats by 10%.
 - Locust: Color-changing locust that deals 1.2x Isaac's damage.
 
   - The trinket this item drops should not be able to spawn naturally unless somehow another mod uses and unlocks an achievement ID of `759807`.
