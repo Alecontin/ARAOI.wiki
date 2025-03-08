@@ -11,6 +11,7 @@ Here you will find a list of all the items this mod adds, as well as all the inf
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/3d_glasses.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#3d-glasses)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/bag_of_holding.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#bag-of-holding)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/eternal_dplopia.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#eternal-dplopia)
+[<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/gamblecore.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#gamblecore)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/glass_die.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#glass-die)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/recycle.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#recycle)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rubiks_cube.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#rubiks-cube)
