@@ -35,10 +35,10 @@ Here is a list of all the active items along with some additional information if
 
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/gamblecore.png?raw=true" width=64 align="top"/></sup>Gamblecore![Q3](https://github.com/user-attachments/assets/1317ebf5-d47b-41e7-b3be-a7137f6a9ca2)
-- Spawns 3 reels above Isaac
-- Getting a line of 2 symbols gives Isaac a respective stat up
-- Getting a line of 3 symbols spawns an item related to the respective stat
-- Costs 7 coins per use
+- Spawns 3 reels above Isaac.
+- Getting a line of 2 symbols gives Isaac a respective stat up.
+- Getting a line of 3 symbols spawns an item related to the respective stat.
+- Costs 7 coins per use.
 
   - All the possible rewards are:
     - 0.14 Speed
