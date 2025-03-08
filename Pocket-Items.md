@@ -14,9 +14,11 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
   - A really cool use for this item is, let's say you got the following items in this order: Soy Milk, Rock Bottom, Polyphemus. Obviously, it would've been better to get Polyphemus first, then Rock Bottom and finally Soy Milk. With this card you are able to reorder your items for better stats. Or, you know, pick up the good items and reroll the mid ones. Just be careful when dropping more than 10, as some items will stack on other pedestals.
 
 ## Inverted Magician
-- Activates the effects of both The Magician, The Magician? and gives you flight for the room.
+- Gives isaac Ultra Instinct for 15 seconds.
+- Tarot Cloth: 15 -> 30.
 
-  - Yeah, I didn't have any good ideas for this card.
+  - Finally figured out what to do with this card!
+  - It even has sound effects!
 
 ## Inverted High Priestess
 - Activates the effects of The High Priestess? and 8 Mom's Toenail.
@@ -93,11 +95,11 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted Temperance
 - Drains all of Isaac's Red Hearts.
-- +0.75 Damage for every Half a Heart lost.
+- Damage & Speed up for every {{HalfHeart}} Half a Heart lost.
+- Every Half Heart lost triggers on-hit effects.
 - Tarot Cloth: Effect is calculated as if Isaac had double his current health.
 
   - First thing that came to mind was the Blood Oath item, so that's what I made, Blood Oath as a card.
-  - Turns out that the Blood Oath damage calculation from the wiki is not accurate at all, got frustrated so I changed it.
 
 ## Inverted Devil
 - Teleports Isaac to the Treasure Room, turning it into a Devil Treasure Room if it hasn't been visited yet.
