@@ -34,7 +34,7 @@ Here is a list of all the active items along with some additional information if
   - The deletion chance of a cursed item is displayed in it's External Item Description and is calculated for the closest player to it.
 
 
-## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/gamblecore.png?raw=true" width=64 align="top"/></sup>Gamblecore![Q3](https://github.com/user-attachments/assets/1317ebf5-d47b-41e7-b3be-a7137f6a9ca2)
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/gamblecore.png?raw=true" width=64 align="top"/></sup>Gamblecore![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
 - Spawns 3 reels above Isaac.
 - Getting a line of 2 symbols gives Isaac a respective stat up.
 - Getting a line of 3 symbols spawns an item related to the respective stat.
