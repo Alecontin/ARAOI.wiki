@@ -58,6 +58,20 @@ Here is a list of all the active items along with some additional information if
 
   - Although untested, it should work with modded item pools, in which case the displayed icon will resemble the Steam icon.
 
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/katana.png?raw=true" width=64 align="top"/></sup>Katana![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
+- Isaac holds the sword and counters incoming damage.
+- Countering just before getting hit will Parry instead
+- Parrying an attack will teleport Isaac behind the attacker and deal 10x Isaac's damage.
+- Countering and Parrying restore some charge.
+- Using the item while invincible disables parrying.
+- Car Battery: Doubles the parry window.
+- Locust: Gray locust that deals 3x Isaac's damage.
+
+  - There are some dedicated synergies for: Dr. Fetus, Epic Fetus, Proptosis, Lump of Coal, Holy Light, Ocular Rift, Tech Items and Brimstone.
+  - The counter time lasts as much as the item holding animation.
+  - Parry window is 4 frames. 8 with Car Battery.
+  - There's no easy way to use the Bone Club melee attack, so I resorted to just making my own messy workaround.
+
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/recycle.png?raw=true" width=64 align="top"/></sup>Recycle![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - Turns a selected collectible into random variants of 1 Bomb, 1 Key and 1 Coin pickups.
 - 1 in 5 chance of spawning a collectible instead.
