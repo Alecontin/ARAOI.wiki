@@ -13,6 +13,7 @@ Here you will find a list of all the items this mod adds, as well as all the inf
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/eternal_dplopia.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#eternal-dplopia)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/gamblecore.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#gamblecore)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/glass_die.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#glass-die)
+[<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/katana.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#katana
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/recycle.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#recycle)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rubiks_cube.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#rubiks-cube)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/spellbook.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#spellbook)
@@ -23,6 +24,7 @@ Here you will find a list of all the items this mod adds, as well as all the inf
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/duality_halo.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Passive-Items#duality-halo)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/gambling_chips.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Passive-Items#gambling-chips)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/lucky_coin.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Passive-Items#lucky-coin)
+[<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/lunchbox.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Passive-Items#lunchbox)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rainbow_headband.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Passive-Items#rainbow-headband)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/sacrificial_heart.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Passive-Items#sacrificial-heart)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/vampire_cloak.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Passive-Items#vampire-cloak)
