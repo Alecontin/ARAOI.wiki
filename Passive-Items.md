@@ -37,6 +37,11 @@
 
   - Pretty sure I could've made it work for lasers as well but can't because of the way I made the floating coin.
 
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/lucky_coin.png?raw=true" width=64 align="top"/></sup>Lunchbox![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
+- Picking up any food item will gulp your held trinkets.
+
+  - Smelter or getting lucky with your pills are the only options to gulp trinkets as The Lost, so I added a third option.
+
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rainbow_headband.png?raw=true" width=64 align="top"/></sup>Rainbow Headband![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - Isaac leaves a trail of rainbow creep.
 - The creep deals 66% of Isaac's damage per tick and inherits his tear effects.
