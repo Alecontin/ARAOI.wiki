@@ -3,7 +3,7 @@
 - +1 Luck.
 - Spawns a random pickup at the start of the next run.
 - Pickups can be any variant of: Coin, Key, Bomb, Heart, Battery, Chest
-- Locust: Small white locust that deals 0.5x Isaac's damage.
+- Locust: Small white locust that deals 0.5x Isaacs damage.
 
   - When picking up Eden's Blessing, the Tears stat given by Blessing's Petal will be removed.
   - This item can spawn every type of chest, and I really mean EVERY type of chest, including Mom's Chest, however, that is extremely rare.
@@ -11,7 +11,7 @@
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/duality_halo.png?raw=true" width=64 align="top"/></sup>Duality Halo![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - If a Deal doesn't spawn, it will try to spawn a deal item in the boss room using the deal spawn chance.
 - Taking an item spawned this way will not affect deal chance.
-- Locust: Small black and white locusts that deal 0.5x Isaac's damage.
+- Locust: Small black and white locusts that deal 0.5x Isaacs damage.
 
   - I originally wanted to make it so if you took a Devil Deal it would lock you into them, but I couldn't figure out how to detect when the player picks up a specific item pedestal.
 
@@ -44,7 +44,7 @@
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rainbow_headband.png?raw=true" width=64 align="top"/></sup>Rainbow Headband![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - Isaac leaves a trail of rainbow creep.
-- The creep deals 66% of Isaac's damage per tick and inherits his tear effects.
+- The creep deals 66% of Isaacs damage per tick and inherits his tear effects.
 - The trail timeout increases by 3 update frames every 25 seconds.
 - Locust: Rainbow locust that leaves behind rainbow creep.
 
@@ -74,7 +74,7 @@
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/voodoo_body.png?raw=true" width=64 align="top"/></sup>Voodoo Body![Q3](https://github.com/user-attachments/assets/1317ebf5-d47b-41e7-b3be-a7137f6a9ca2)
 - +1 Black Heart.
 - Damaging an enemy will spawn a pin on a random enemy that deals 35% of the original damage and ignores armor.
-- Pins copy the majority of Isaac's tear effects.
+- Pins copy the majority of Isaacs tear effects.
 - If Isaac has Voodo Head, the pins will deal 50% of the original damage instead.
 - Locust: Gray locust that spawns pins on random enemies on hit.
 
