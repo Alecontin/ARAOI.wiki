@@ -67,7 +67,7 @@
 - Requires Red Heart pickups to recharge.
 - Holy Mantle will get used first.
 
-  - I wanted to add trails to the bats, but I can't seem to be able to change the `TRAIL_PARTICLE`'s color to black.
+  - I wanted to add trails to the bats, but I can't seem to be able to change the `TRAIL_PARTICLE`s color to black.
   - This item is supposed to be a counterpart to Holy Mantle. I mean, it should be pretty obvious.
   - Due to the fact that you can go through enemies, this item has slightly more invulnerability frames than normal.
 
