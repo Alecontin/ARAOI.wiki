@@ -1,10 +1,10 @@
 Here is a list of all the active items along with some additional information if the item needs it.
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/3d_glasses.png?raw=true" width=64 align="top"/></sup>3D Glasses![Q1](https://github.com/user-attachments/assets/c9dafaee-3a65-4ccb-ae8c-2d6e88e99e72)
-- Toggles Isaac's color between [[red]] and [blue]().
+- Toggles Isaacs color between [[red]] and [blue]().
 - While held, enemy projectiles will spawn with a [[red]] and [blue]() tint.
 - Isaac will not take damage from tears of the same color as him.
-- Locust: Small [[red]] and [blue]() locusts that deal 0.5x Isaac's damage.
+- Locust: Small [[red]] and [blue]() locusts that deal 0.5x Isaacs damage.
 
   - Panic button will not make you immortal since it doesn't account for the `ModCallbacks.MC_PRE_PROJECTILE_COLLISION` callback being overwritten.
 
@@ -61,11 +61,11 @@ Here is a list of all the active items along with some additional information if
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/katana.png?raw=true" width=64 align="top"/></sup>Katana![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
 - Isaac holds the sword and counters incoming damage.
 - Countering just before getting hit will Parry instead
-- Parrying an attack will teleport Isaac behind the attacker and deal 10x Isaac's damage.
+- Parrying an attack will teleport Isaac behind the attacker and deal 10x Isaacs damage.
 - Countering and Parrying restore some charge.
 - Using the item while invincible disables parrying.
 - Car Battery: Doubles the parry window.
-- Locust: Gray locust that deals 3x Isaac's damage.
+- Locust: Gray locust that deals 3x Isaacs damage.
 
   - There are some dedicated synergies for: Dr. Fetus, Epic Fetus, Proptosis, Lump of Coal, Holy Light, Ocular Rift, Tech Items and Brimstone.
   - The counter time lasts as much as the item holding animation.
@@ -85,7 +85,7 @@ Here is a list of all the active items along with some additional information if
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rubiks_cube.png?raw=true" width=64 align="top"/></sup>Rubik's Cube![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - 10% chance of dropping a [<sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true" h="16" align="top"/></sup>Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) and destroying itself.
 - Wisp: Each wisp will enhance the [<sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/trinkets/rubiks_cube_solved.png?raw=true" h="16" align="top"/></sup>Solved Rubik's Cube](https://github.com/Alecontin/ARAOI/wiki/Trinkets#solved-rubiks-cube) stats by 10%.
-- Locust: Color-changing locust that deals 1.2x Isaac's damage.
+- Locust: Color-changing locust that deals 1.2x Isaacs damage.
 
   - The trinket this item drops should not be able to spawn naturally unless somehow another mod uses and unlocks an achievement ID of `759807`.
   - If you have Golden Trinkets unlocked, succeeding in your first try will drop a golden version of the Solved Rubik's Cube.
@@ -111,7 +111,7 @@ Here is a list of all the active items along with some additional information if
 - Each pickup consumes 1 charge.
 - !!! Can't be recharged !!!
 - The Lost: When used within a Devil Deal, Black Market, or the first room in the Dark Room, consumes all charges and makes all items free, allowing Isaac to pick up all the items.
-- Locust: 2 small red locusts that deal 0.5x Isaac's damage.
+- Locust: 2 small red locusts that deal 0.5x Isaacs damage.
 
   - ~~I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.~~
   - Turns out it was a Null Effect
