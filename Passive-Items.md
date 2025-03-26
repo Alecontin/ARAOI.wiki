@@ -6,7 +6,7 @@
 - Locust: Small white locust that deals 0.5x Isaacs damage.
 
   - When picking up Eden's Blessing, the Tears stat given by Blessing's Petal will be removed.
-  - This item can spawn every type of chest, and I really mean EVERY type of chest, including Mom's Chest, however, that is extremely rare.
+  - This item can spawn every type of chest, and I really mean EVERY type of chest, including Mom's Chest. However, that is extremely rare.
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/duality_halo.png?raw=true" width=64 align="top"/></sup>Duality Halo![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - If a Deal doesn't spawn, it will try to spawn a deal item in the boss room using the deal spawn chance.
