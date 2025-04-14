@@ -95,7 +95,7 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
 
 ## Inverted Temperance
 - Drains all of Isaac's Red Hearts.
-- Damage & Speed up for every {{HalfHeart}} Half a Heart lost.
+- Damage & Speed up for every Half a Heart lost.
 - Every Half Heart lost triggers on-hit effects.
 - Tarot Cloth: Effect is calculated as if Isaac had double his current health.
 
