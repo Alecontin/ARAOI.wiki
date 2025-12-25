@@ -59,22 +59,17 @@ Here is a list of all the active items along with some additional information if
   - Although untested, it should work with modded item pools, in which case the displayed icon will resemble the Steam icon.
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/katana.png?raw=true" width=64 align="top"/></sup>Katana![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
-- Isaac holds the sword and counters incoming damage.
-- Countering just before getting hit will Parry instead
-- Parrying an attack will teleport Isaac behind the attacker and deal 10x Isaac's damage.
-- Countering and Parrying restore some charge.
-- Using the item while invincible disables parrying.
-- Car Battery: Doubles the parry window.
+- Isaac swings the Katana in the direction he shoots, doing 0.8x Isaac's Damage.
+- Swings mark the last enemy hit.
+- Using the item gives Isaac a 1 second shield and teleports him behind the marked enemy, doing 5x Isaac's damage to enemies in between.
 - Locust: Gray locust that deals 3x Isaac's damage.
 
   - There are some dedicated synergies for: Dr. Fetus, Epic Fetus, Proptosis, Lump of Coal, Holy Light, Ocular Rift, Tech Items and Brimstone.
-  - The counter time lasts as much as the item holding animation.
-  - Parry window is 4 frames. 8 with Car Battery.
   - There's no easy way to use the Bone Club melee attack, so I resorted to just making my own messy workaround.
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/recycle.png?raw=true" width=64 align="top"/></sup>Recycle![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - Turns a selected collectible into random variants of 1 Bomb, 1 Key and 1 Coin pickups.
-- 1 in 5 chance of spawning a collectible instead.
+- 1 in 5 chance of spawning a collectible from a random pool instead.
 - Recycling this item will yield no rewards!
 - Car Battery: Spawns 1 random extra pickup.
 - Wisp: Spawns a Lemegeton wisp of the removed collectible.
@@ -89,6 +84,16 @@ Here is a list of all the active items along with some additional information if
 
   - The trinket this item drops should not be able to spawn naturally unless somehow another mod uses and unlocks an achievement ID of `759807`.
   - If you have Golden Trinkets unlocked, succeeding in your first try will drop a golden version of the Solved Rubik's Cube.
+
+
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/soda.png?raw=true" width=64 align="top"/></sup>Soda![Q3](https://github.com/user-attachments/assets/1317ebf5-d47b-41e7-b3be-a7137f6a9ca2)
+- !!! Single Use !!!
+- Sets Isaac's speed to 0.70.
+- +0.05 Speed every 5s.
+- Speed Ups get converted into equivalent Damage Multipliers.
+- Isaac dies after reaching max speed, which happens after ~10 minutes.
+
+  - Speed Ups acquired before using the item will also get converted.
 
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/spellbook.png?raw=true" width=64 align="top"/></sup>Spellbook![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
@@ -108,10 +113,9 @@ Here is a list of all the active items along with some additional information if
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/wire_cutter.png?raw=true" width=64 align="top"/></sup>Wire Cutter![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - Allows Isaac to collect all pickups instead of choosing between them.
-- Each pickup consumes 1 charge.
+- Each pair of pickups consumes 1 charge.
 - !!! Can't be recharged !!!
 - The Lost: When used within a Devil Deal, Black Market, or the first room in the Dark Room, consumes all charges and makes all items free, allowing Isaac to pick up all the items.
 - Locust: 2 small red locusts that deal 0.5x Isaac's damage.
 
-  - ~~I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.~~
-  - Turns out it was a Null Effect
+  - ~~I couldn't find a way of detecting if the player got hit by Esau or used the White Fireplace so I couldn't account for that.~~ Turns out it was a Null Effect
