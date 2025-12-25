@@ -88,10 +88,8 @@ I wanted them to have an "Inverted" effect, but Reverse cards already do that, s
   - Made it spawn the hanged man himself. Pretty useful for preventing it's spawn in shops and secret rooms.
 
 ## Inverted Death
-- Spawns a friendly Death Horseman.
-- Tarot Cloth: Twice.
-
-  - I now realize I should've made it just instantly kill Isaac.
+- Revives killed enemies in the room as allies.
+- Tarot Cloth: Double trouble!
 
 ## Inverted Temperance
 - Drains all of Isaac's Red Hearts.
