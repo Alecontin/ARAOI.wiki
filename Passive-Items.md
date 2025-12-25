@@ -73,9 +73,9 @@
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/voodoo_body.png?raw=true" width=64 align="top"/></sup>Voodoo Body![Q3](https://github.com/user-attachments/assets/1317ebf5-d47b-41e7-b3be-a7137f6a9ca2)
 - +1 Black Heart.
-- Damaging an enemy will spawn a pin on a random enemy that deals 65% of the original damage and ignores armor.
+- Damaging an enemy will spawn a pin on a random enemy that deals 35% of the original damage and ignores armor.
 - Pins copy the majority of Isaac's tear effects.
-- If Isaac has Voodo Head, the pins will deal 75% of the original damage instead.
+- If Isaac has Voodo Head, the pins will deal 70% of the original damage instead.
 - Locust: Gray locust that spawns pins on random enemies on hit.
 
   - I could've dodged all that manual writing of tear effects if I just spawned a tear on top of the enemies each time a pin hit. However, it didn't sit 
