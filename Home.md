@@ -18,6 +18,7 @@ Here you will find a list of all the items this mod adds, as well as all the inf
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/rubiks_cube.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#rubiks-cube)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/soda.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#soda)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/spellbook.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#spellbook)
+[<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/void_die.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#void_die)
 [<img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/wire_cutter.png?raw=true" width=64/>](https://github.com/Alecontin/ARAOI/wiki/Active-Items#wire-cutter)
 
 ## Passive Items
