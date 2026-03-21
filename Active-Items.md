@@ -110,6 +110,15 @@ Here is a list of all the active items along with some additional information if
   - The Spellbook is unable to roll into the Delirious active item because for some reason it crashes the game.
   - You shouldn't be able to soft-lock yourself in the spell writing state, if you do, you should be able to just fully close the game and continue where you left off.
   - Going over the writing cap will clear the written spell, allowing you to restart if you've made a mistake.
+  - If you play with a Keyboard you can press backspace to delete.
+
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance+/resources/gfx/items/collectibles/void_die.png?raw=true" width=64 align="top"/></sup>Void Die![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
+- Stores the quality of the closest item to Isaac and destroys it.
+- If there is a quality stored, rerolls the closest item to Isaac into an item of the stored quality.
+- Car Battery: 15% chance to upgrade the quality when storing and rerolling items.
+- Wisp: Spawns the wisp of the destroyed item.
+
+  - Like Void, you can destroy the item you are holding. This does not work for rerolls.
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/wire_cutter.png?raw=true" width=64 align="top"/></sup>Wire Cutter![Q2](https://github.com/user-attachments/assets/8dace872-7d0d-41db-83cb-526d59a33697)
 - Allows Isaac to collect all pickups instead of choosing between them.
