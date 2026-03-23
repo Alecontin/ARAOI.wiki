@@ -113,8 +113,8 @@ Here is a list of all the active items along with some additional information if
   - If you play with a Keyboard you can press backspace to delete.
 
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance+/resources/gfx/items/collectibles/void_die.png?raw=true" width=64 align="top"/></sup>Void Die![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
-- Stores the quality of the closest item to Isaac and destroys it.
-- If there is a quality stored, rerolls the closest item to Isaac into an item of the stored quality.
+- Destroys all pedestals and stores the highest quality among them.
+- If there is a quality stored, rerolls all items into the stored quality.
 - Car Battery: 15% chance to upgrade the quality when storing and rerolling items.
 - Wisp: Spawns the wisp of the destroyed item.
 
