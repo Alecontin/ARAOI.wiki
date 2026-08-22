@@ -62,6 +62,11 @@
   - One of my friends really enjoys breaking the game with Tainted Magdalene.
   - Really solid in combination with Voodoo Head as you can get the benefit of the Red Chests without having to spend health to enter the room.
 
+## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/soda.png?raw=true" width=64 align="top"/></sup>Soda![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
+- Converts speed past the cap into damage multiplier.
+
+  - Speed Ups acquired before using the item will also get converted.
+
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/vampire_cloak.png?raw=true" width=64 align="top"/></sup>Vampire Cloak![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
 - Negates the first hit taken once per room and will ignore enemy collision.
 - Requires Red Heart pickups to recharge.
