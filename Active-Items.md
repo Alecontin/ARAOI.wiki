@@ -85,17 +85,6 @@ Here is a list of all the active items along with some additional information if
   - The trinket this item drops should not be able to spawn naturally unless somehow another mod uses and unlocks an achievement ID of `759807`.
   - If you have Golden Trinkets unlocked, succeeding in your first try will drop a golden version of the Solved Rubik's Cube.
 
-
-## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/soda.png?raw=true" width=64 align="top"/></sup>Soda![Q3](https://github.com/user-attachments/assets/1317ebf5-d47b-41e7-b3be-a7137f6a9ca2)
-- !!! Single Use !!!
-- Sets Isaac's speed to 0.70.
-- +0.05 Speed every 5s.
-- Speed Ups get converted into equivalent Damage Multipliers.
-- Isaac dies after reaching max speed, which happens after ~10 minutes.
-
-  - Speed Ups acquired before using the item will also get converted.
-
-
 ## <sup><img src="https://github.com/Alecontin/ARAOI/blob/Repentance/resources/gfx/items/collectibles/spellbook.png?raw=true" width=64 align="top"/></sup>Spellbook![Q4](https://github.com/user-attachments/assets/21b05185-34aa-4fa2-8091-24c7bfa78de7)
 
 - On use, spawns an open Spellbook above Isaac.
